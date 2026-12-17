@@ -1,0 +1,9 @@
+# Archivos del sistema macOS
+.DS_Store
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración local de editores
+.vscode/
